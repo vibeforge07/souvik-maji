@@ -1,4 +1,4 @@
-// Couple, family, ceremony, and venue details for Sunita & Souvik (Bride's side card).
+// Couple, family, ceremony, and venue details for Souvik & Sunita (Groom's side card).
 
 export const invite = {
   couple: {
@@ -10,7 +10,7 @@ export const invite = {
     blessing: "॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥",
     titleTop: "শুভ",
     titleBottom: "বিবাহ",
-    names: "সুনিতা ও শৌভিক",
+    names: "শৌভিক ও সুনিতা",
     dateBn: "৮ই ফাল্গুন ১৪৩৩",
     hint: "নিচে নামুন",
     tapHint: "ছুঁয়ে দেখুন",
@@ -104,8 +104,8 @@ export const invite = {
         id: "bouvat",
         image: "event-bouvat",
         name: "বউভাত",
-        day: "রবিবার, ৮ই ফাল্গুন",
-        time: "রাত ৮টা থেকে",
+        day: "মঙ্গলবার, ১০ই ফাল্গুন",
+        time: "প্রীতিভোজ নিমন্ত্রণ: ২১শে ফেব্রুয়ারি, রবিবার",
       },
     ],
   },
@@ -114,14 +114,15 @@ export const invite = {
     heading: "সবিনয় নিবেদন",
     salutation: "মহাশয় / মহাশয়া,",
     paragraphs: [
-      "প্রজাপতির আশীর্বাদে আগামী ৮ই ফাল্গুন ১৪৩৩, রবিবার (ইং ২১শে ফেব্রুয়ারি ২০২৭) আমাদের একমাত্র কন্যা কল্যাণীয়া সুনিতার সঙ্গে কদমতলা, হাওড়া নিবাসী শ্রী শ্যামল মাজী ও শ্রীমতী কেয়া মাজীর একমাত্র পুত্র কল্যাণীয় শৌভিকের শুভ বিবাহ স্থির হয়েছে।",
-      "আগামী ২১শে ফেব্রুয়ারি ২০২৭, রবিবার প্রীতিভোজে (বউভাত) আপনার সপরিবারে সাদর নিমন্ত্রণ রইল।",
-      "এই শুভদিনে আপনি সপরিবারে এসে নবদম্পতিকে আশীর্বাদ করলে আমরা খুশি হব।",
+      "প্রজাপতির আশীর্বাদে আগামী ৮ই ফাল্গুন ১৪৩৩, রবিবার (ইং ২১শে ফেব্রুয়ারি ২০২৭) আমাদের একমাত্র পুত্র কদমতলা, হাওড়া নিবাসী কল্যাণীয় শৌভিকের সঙ্গে পঞ্চাননতলা, হাওড়া নিবাসী শ্রী সুনিল হাজরা ও শ্রীমতী সবিতা হাজরার একমাত্র কন্যা কল্যাণীয়া সুনিতার শুভ বিবাহ স্থির হয়েছে।",
+      "আগামী ১০ই ফাল্গুন ১৪৩৩, মঙ্গলবার (ইং ২৩শে ফেব্রুয়ারি ২০২৭) বউভাত অনুষ্ঠান; তবে প্রীতিভোজের সাদর নিমন্ত্রণ রইল আগামী ৮ই ফাল্গুন ১৪৩৩, রবিবার (ইং ২১শে ফেব্রুয়ারি ২০২৭) উৎসব ভবন, হাওড়ায়।",
+      "এই শুভদিনে আপনি সপরিবারে এসে নবদম্পতিকে আশীর্বাদ ও প্রীতিভোজে অংশগ্রহণ করলে আমরা একান্ত আনন্দিত হব।",
       "পত্র দ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।",
     ],
     closing: "বিনীত",
     signers: [
-      "শ্রী সুনিল হাজরা",
+      "শ্রী শ্যামল মাজী",
+      "শ্রীমতী কেয়া মাজী",
     ],
   },
   schedule: {
@@ -131,7 +132,7 @@ export const invite = {
       events: [
         {
           title: "শুভ বিবাহ",
-          date: "রবিবার, ৮ই ফাল্গুন ১৪৩৩",
+          date: "রবিবার, ৮ই ফাল্গুন ১৪৩৩ (২১শে ফেব্রুয়ারি)",
           time: "লগ্ন সন্ধ্যা ৫টা ৪৫ মিনিট",
           note: "",
           venueLabel: "স্থান",
@@ -141,10 +142,10 @@ export const invite = {
           mapUrl: "https://www.google.com/maps/search/?api=1&query=Utsav+Bhavan,+22+Kaliprasad+Banerjee+Lane,+Kadamtala,+Howrah+711101",
         },
         {
-          title: "প্রীতিভোজ (বউভাত)",
-          date: "রবিবার, ৮ই ফাল্গুন ১৪৩৩",
-          time: "রাত ৮টা থেকে",
-          note: "২১শে ফেব্রুয়ারি প্রীতিভোজে সাদর নিমন্ত্রণ রইল",
+          title: "বউভাত",
+          date: "মঙ্গলবার, ১০ই ফাল্গুন ১৪৩৩ (২৩শে ফেব্রুয়ারি)",
+          time: "বউভাত অনুষ্ঠান",
+          note: "প্রীতিভোজ (খাওয়ার নিমন্ত্রণ): রবিবার, ২১শে ফেব্রুয়ারি ২০২৭ (উৎসব ভবন)",
           venueLabel: "স্থান",
           venue: "বাসভবন",
           address: "কদমতলা, হাওড়া",
@@ -167,7 +168,7 @@ export const invite = {
       events: [
         {
           title: "Wedding",
-          date: "Sunday, 21 February 2027",
+          date: "Sunday, 21 February 2027 (8th Falgun 1433)",
           time: "Muhurat 5:45 pm",
           note: "",
           venueLabel: "Venue",
@@ -178,9 +179,9 @@ export const invite = {
         },
         {
           title: "Reception (Boubhat)",
-          date: "Sunday, 21 February 2027",
-          time: "8 pm onwards",
-          note: "Cordially invited to the feast on 21 February 2027",
+          date: "Tuesday, 23 February 2027 (10th Falgun 1433)",
+          time: "Boubhat Ceremony",
+          note: "Feast (Pritibhoj) invitation: Sunday, 21 February 2027 (Utsav Bhavan)",
           venueLabel: "Venue",
           venue: "Basbhavan",
           address: "Kadamtala, Howrah",
@@ -201,19 +202,19 @@ export const invite = {
     ics: [
       {
         uid: "wedding-20270221@gaatchhora",
-        summary: "শুভ বিবাহ — সুনিতা ও শৌভিক",
-        description: "সুনিতা ও শৌভিকের শুভ বিবাহ",
+        summary: "শুভ বিবাহ ও প্রীতিভোজ — শৌভিক ও সুনিতা",
+        description: "শৌভিক ও সুনিতার শুভ বিবাহ ও ২১শে ফেব্রুয়ারি প্রীতিভোজের নিমন্ত্রণ",
         location: "উৎসব ভবন, ২২ কালীপ্রসাদ ব্যানার্জি লেন, কদমতলা, হাওড়া – ৭১১১০১",
         start: "2027-02-21T12:15:00Z",
         end: "2027-02-21T16:15:00Z",
       },
       {
-        uid: "reception-20270221@gaatchhora",
-        summary: "প্রীতিভোজ (বউভাত) — সুনিতা ও শৌভিক",
-        description: "সুনিতা ও শৌভিকের প্রীতিভোজ",
+        uid: "boubhat-20270223@gaatchhora",
+        summary: "বউভাত — শৌভিক ও সুনিতা",
+        description: "শৌভিক ও সুনিতার বউভাত অনুষ্ঠান (২৩শে ফেব্রুয়ারি)। প্রীতিভোজের নিমন্ত্রণ ২১শে ফেব্রুয়ারি উৎসব ভবনে।",
         location: "বাসভবন, কদমতলা, হাওড়া",
-        start: "2027-02-21T14:30:00Z",
-        end: "2027-02-21T18:00:00Z",
+        start: "2027-02-23T14:30:00Z",
+        end: "2027-02-23T18:00:00Z",
       },
     ],
   },
@@ -221,9 +222,9 @@ export const invite = {
     line: "আসবেন কিন্তু।",
     shower: "ফুল ছড়ান",
     share: "নিমন্ত্রণ পাঠান",
-    shareText: "সুনিতা আর শৌভিকের বিয়ের নিমন্ত্রণ",
+    shareText: "শৌভিক আর সুনিতার বিয়ের নিমন্ত্রণ",
     copied: "লিংক কপি হয়েছে",
-    names: "সুনিতা ও শৌভিক",
+    names: "শৌভিক ও সুনিতা",
   },
 } as const;
 

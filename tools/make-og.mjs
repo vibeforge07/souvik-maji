@@ -107,8 +107,8 @@ const textSvg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}
   <text x="360" y="232" text-anchor="middle" font-family="Shonar Bangla, Nirmala UI, sans-serif" font-weight="bold" font-size="88" fill="url(#titleGold)">শুভ বিবাহ</text>
 
   <!-- Couple Names -->
-  <text x="360" y="324" text-anchor="middle" font-family="Shonar Bangla, Nirmala UI, sans-serif" font-weight="bold" font-size="56" fill="#2A0305" fill-opacity="0.55" dy="3">সুনিতা ও শৌভিক</text>
-  <text x="360" y="324" text-anchor="middle" font-family="Shonar Bangla, Nirmala UI, sans-serif" font-weight="bold" font-size="56" fill="#FFF8E7">সুনিতা ও শৌভিক</text>
+  <text x="360" y="324" text-anchor="middle" font-family="Shonar Bangla, Nirmala UI, sans-serif" font-weight="bold" font-size="56" fill="#2A0305" fill-opacity="0.55" dy="3">শৌভিক ও সুনিতা</text>
+  <text x="360" y="324" text-anchor="middle" font-family="Shonar Bangla, Nirmala UI, sans-serif" font-weight="bold" font-size="56" fill="#FFF8E7">শৌভিক ও সুনিতা</text>
 
   <!-- Divider -->
   <rect x="175" y="366" width="370" height="2" fill="url(#divLine)"/>

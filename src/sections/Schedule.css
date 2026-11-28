@@ -115,12 +115,14 @@
 }
 
 .sc-note {
-  margin-top: 8px;
-  padding: 5px 14px;
-  border-radius: 999px;
+  margin-top: 12px;
+  max-width: 380px;
+  padding: 8px 18px;
+  border-radius: 16px;
   background: rgba(179, 18, 27, 0.08);
   border: 1px solid rgba(184, 138, 44, 0.4);
   font-size: clamp(14px, 3.6vw, 16px);
+  line-height: 1.45;
   color: var(--sindoor);
 }
 
@@ -258,12 +260,15 @@
   .sc {
     padding-bottom: clamp(120px, 12vw, 200px);
   }
+
   .sc-prop {
     width: min(24vw, 400px);
   }
+
   .sc-prop-l {
     left: 2vw;
   }
+
   .sc-prop-r {
     right: 2vw;
   }

@@ -108,29 +108,33 @@ export function Schedule() {
                   <p className="sc-date">{e.date}</p>
                   <p className="sc-time">{e.time}</p>
                   {e.note && <p className="sc-note">{e.note}</p>}
-                  <p className="sc-venue">
-                    <span>{e.venueLabel}</span>
-                    {e.venue}
-                  </p>
-                  <p className="sc-address">{e.address}</p>
-                  <a
-                    className="sc-map"
-                    href={e.mapUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path
-                        d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.7"
-                        strokeLinejoin="round"
-                      />
-                      <circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" strokeWidth="1.7" />
-                    </svg>
-                    {e.mapLabel}
-                  </a>
+                  {e.venue && (
+                    <p className="sc-venue">
+                      <span>{e.venueLabel}</span>
+                      {e.venue}
+                    </p>
+                  )}
+                  {e.address && <p className="sc-address">{e.address}</p>}
+                  {e.mapUrl && (
+                    <a
+                      className="sc-map"
+                      href={e.mapUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                          d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.7"
+                          strokeLinejoin="round"
+                        />
+                        <circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" strokeWidth="1.7" />
+                      </svg>
+                      {e.mapLabel}
+                    </a>
+                  )}
                 </motion.div>
               </AnimatePresence>
             </Reveal>

@@ -254,6 +254,9 @@
   .sc-events {
     grid-template-columns: 1fr 1fr;
   }
+  .sc-events:has(> :only-child) {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (min-width: 1024px) {
